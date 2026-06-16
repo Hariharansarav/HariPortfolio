@@ -1,26 +1,52 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FAE4CF;
+  --foreground: #16214D;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-poppins: var(--font-poppins), sans-serif;
+  --font-inter: var(--font-inter), sans-serif;
+  --font-kalam: var(--font-kalam), cursive;
+  --font-plus-jakarta: var(--font-plus-jakarta), sans-serif;
+  
+  /* Scrapbook specific colors */
+  --color-scrap-bg: #FAE4CF;
+  --color-scrap-yellow: #FFF7CC;
+  --color-scrap-blue: #DEE8FF;
+  --color-scrap-dark: #1E2A5A;
+  --color-scrap-darker: #16214D;
+  --color-scrap-accent: #F59E0B;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden; /* Prevent horizontal scroll from rotated elements */
+}
+
+/* Custom utilities for masking tape and torn paper effects can go here */
+.masking-tape {
+  background: rgba(243, 225, 175, 0.7);
+  box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.torn-paper {
+  /* Simple CSS trick for a ripped effect on the bottom */
+  position: relative;
+}
+.torn-paper::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background-image: radial-gradient(circle at 10px 0, transparent 10px, inherit 11px);
+  background-size: 20px 10px;
+  background-repeat: repeat-x;
 }
