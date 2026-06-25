@@ -1,0 +1,301 @@
+.logsContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px 80px;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.logRow {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.logRowReversed {
+  display: grid;
+  grid-template-columns: 0.7fr 1.3fr;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Lined paper log card styling */
+.logCard {
+  background-color: #ffffff; /* White background as per mockup */
+  background-image: linear-gradient(rgba(22, 33, 77, 0.03) 1px, transparent 1px);
+  background-size: 100% 28px;
+  border-radius: 12px;
+  padding: 40px 36px 56px;
+  box-shadow: var(--shadow-paper);
+  border: 1px solid rgba(22, 33, 77, 0.05);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  overflow: hidden;
+}
+
+.logHeader {
+  border-bottom: 2px dashed rgba(22, 33, 77, 0.1);
+  padding-bottom: 16px;
+}
+
+.companyInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.companyName {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  letter-spacing: -0.5px;
+}
+
+.metaDataGroup {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #0369a1;
+  background-color: #e0f2fe;
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-family: "Poppins", sans-serif;
+}
+
+.metaRow img {
+  filter: brightness(0) saturate(100%) invert(29%) sepia(82%) saturate(1514%) hue-rotate(174deg) brightness(88%) contrast(96%);
+}
+
+.logBody {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.roleTitle {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  letter-spacing: -0.5px;
+}
+
+.roleDesc {
+  margin: 0;
+  font-size: 15.5px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-family: "Poppins", sans-serif;
+}
+
+.keyTasksSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tasksTitle {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 800;
+  font-family: "Sora", sans-serif;
+  color: #835500;
+  letter-spacing: 1.5px;
+}
+
+.tasksList {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tasksList li {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  font-family: "Poppins", sans-serif;
+}
+
+.logFooter {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px dashed rgba(22, 33, 77, 0.1);
+  padding-top: 16px;
+}
+
+.logNumber {
+  font-family: "Kalam", cursive;
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.edgePattern {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+/* Side Accents (Scattered Polaroid & Note) */
+.sideAccents {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.polaroidPhoto {
+  background-color: #ffffff;
+  padding: 16px 16px 20px;
+  box-shadow: var(--shadow-polaroid);
+  border-radius: 4px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.tapeAccent {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-3deg);
+  width: 80px;
+  height: 22px;
+  background-color: rgba(242, 230, 179, 0.7);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+  border-left: 1.5px dashed rgba(22,33,77,0.08);
+  border-right: 1.5px dashed rgba(22,33,77,0.08);
+  z-index: 10;
+}
+
+.photoFrame {
+  background-color: #121212;
+  overflow: hidden;
+  border-radius: 2px;
+  display: flex;
+  aspect-ratio: 1.1 / 1;
+}
+
+.photoImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photoLabel {
+  font-family: "Kalam", cursive;
+  font-size: 13.5px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+/* Lesson Learned Sticky */
+.lessonSticky {
+  background-color: #fff9c4; /* Bright sticky yellow as per mockup */
+  box-shadow: var(--shadow-sticky);
+  padding: 28px 24px;
+  border-radius: 4px;
+  border: 1px solid rgba(22, 33, 77, 0.04);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.blueSticky {
+  background-color: #dbeafe !important; /* Soft paper blue */
+  border: 1px solid rgba(30, 64, 175, 0.1) !important;
+}
+
+.blueSticky .stickyHeader {
+  color: #1e3a8a !important;
+}
+
+.stickyFold {
+  position: absolute;
+  top: 0;
+  right: 0;
+  border-width: 0 16px 16px 0;
+  border-style: solid;
+  border-color: transparent var(--bg-primary) rgba(0, 0, 0, 0.08) rgba(0, 0, 0, 0.08);
+  width: 0;
+  height: 0;
+}
+
+.stickyHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  font-family: "Sora", sans-serif;
+  color: #835500;
+  letter-spacing: 1px;
+}
+
+.stickyContent {
+  margin: 0;
+  font-size: 16px;
+  font-family: "Kavivanar", cursive;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.airplaneTrailWrapper {
+  width: 100%;
+}
+
+@media screen and (max-width: 992px) {
+  .logRow,
+  .logRowReversed {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  
+  .sideAccents {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .polaroidPhoto,
+  .lessonSticky {
+    flex: 1;
+    transform: rotate(0deg) !important;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .sideAccents {
+    flex-direction: column;
+  }
+  
+  .logCard {
+    padding: 30px 20px 40px;
+  }
+}

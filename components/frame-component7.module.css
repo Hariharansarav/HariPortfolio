@@ -1,0 +1,117 @@
+.projectsHeaderSection {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 40px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.headerInfoGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 680px;
+  flex: 1;
+}
+
+.titleWrapper {
+  position: relative;
+  display: inline-block;
+  align-self: flex-start;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 54px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.highlightText {
+  color: var(--text-primary);
+  position: relative;
+  z-index: 2;
+}
+
+.titleScribble {
+  position: absolute;
+  bottom: -15px;
+  right: 0;
+  width: 200px;
+  height: auto;
+  z-index: 1;
+}
+
+.sectionDescription {
+  margin: 10px 0 0 0;
+  font-size: 18px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-family: "Poppins", sans-serif;
+}
+
+.selectedWorksTagGroup {
+  display: flex;
+  align-items: flex-end;
+}
+
+.checklistCardWrapper {
+  max-width: 320px;
+  display: block;
+  transform: rotate(2deg);
+  transition: var(--transition-spring);
+  filter: drop-shadow(0 8px 16px rgba(22, 33, 77, 0.06));
+}
+
+.checklistCardWrapper:hover {
+  transform: rotate(-1deg) translateY(-8px) scale(1.02);
+  filter: drop-shadow(0 16px 28px rgba(22, 33, 77, 0.14));
+}
+
+.checklistCard {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+@media screen and (max-width: 992px) {
+  .sectionTitle {
+    font-size: 44px;
+  }
+
+  .sectionDescription {
+    font-size: 16.5px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .projectsHeaderSection {
+    padding: 40px 16px 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .sectionTitle {
+    font-size: 36px;
+  }
+
+  .titleScribble {
+    width: 140px;
+    bottom: -10px;
+  }
+
+  .checklistCardWrapper {
+    align-self: flex-start;
+    transform: rotate(0deg);
+  }
+}

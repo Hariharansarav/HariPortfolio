@@ -1,0 +1,34 @@
+.frameWrapper {
+  align-self: stretch;
+  display: flex;
+  align-items: flex-start;
+  padding: 0 80px;
+  box-sizing: border-box;
+  max-width: 100%;
+  text-align: left;
+  font-size: 25px;
+  color: #1e2a5a;
+  font-family: Inter;
+}
+.headerParent {
+  height: 80px;
+  flex: 1;
+  position: relative;
+  max-width: 100%;
+}
+.geminiGeneratedImageO4m3s4oIcon {
+  position: absolute;
+  top: 13px;
+  left: 23px;
+  width: 45px;
+  height: 55px;
+  object-fit: cover;
+  z-index: 3;
+}
+@media screen and (max-width: 800px) {
+  .frameWrapper {
+    padding-left: 40px;
+    padding-right: 40px;
+    box-sizing: border-box;
+  }
+}

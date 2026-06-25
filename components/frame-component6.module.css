@@ -1,0 +1,77 @@
+.projectsGridWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px 80px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.projectsLayout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.projectCardWrapper {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: var(--transition-spring);
+  box-shadow: none;
+}
+
+.projectCardWrapper:hover {
+  transform: scale(1.025);
+  box-shadow: none;
+}
+
+.projectCardImage {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cardHotspot {
+  position: absolute;
+  cursor: pointer;
+  background-color: transparent;
+  transition: background-color 0.2s ease;
+  border-radius: 4px;
+}
+
+.cardHotspot:hover {
+  background-color: rgba(22, 33, 77, 0.05); /* Highlight hotspot areas on hover */
+}
+
+/* Wide card spans 2 columns in the grid */
+.wideCard {
+  grid-column: span 2;
+}
+
+/* Responsiveness Media Queries */
+@media screen and (max-width: 992px) {
+  .projectsLayout {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+  
+  .wideCard {
+    grid-column: span 2;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .projectsGridWrapper {
+    padding: 10px 16px 50px;
+  }
+  
+  .projectsLayout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .wideCard {
+    grid-column: span 1;
+  }
+}

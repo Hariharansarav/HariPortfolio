@@ -1,0 +1,82 @@
+.ctaSection {
+  position: relative;
+  width: 100%;
+  padding: 80px 24px 24px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.ctaContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  position: relative;
+  z-index: 5;
+}
+
+.ctaTitle {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  letter-spacing: -1.5px;
+}
+
+.impactWord {
+  font-family: "Lucida Handwriting", "Kavivanar", "Kalam", cursive;
+  color: var(--accent-gold);
+  font-style: italic;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.conversationButton {
+  text-decoration: none;
+  background-color: var(--text-primary);
+  color: #ffffff;
+  padding: 16px 36px;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 16px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: var(--transition-spring);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.conversationButton:hover {
+  background-color: var(--accent-gold);
+  color: var(--text-primary);
+  transform: scale(1.03);
+}
+
+.arrowIcon {
+  filter: invert(1);
+  transition: var(--transition-smooth);
+}
+
+.conversationButton:hover .arrowIcon {
+  filter: none;
+  transform: translateX(4px);
+}
+
+.airplaneTrailWrapper {
+  width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+  .ctaSection {
+    padding: 60px 16px 80px 16px;
+  }
+
+  .ctaTitle {
+    font-size: 34px;
+  }
+}

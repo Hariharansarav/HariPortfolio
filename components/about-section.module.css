@@ -1,0 +1,210 @@
+.aboutContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* About Layout Grid */
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Cardboard Tag Style */
+.designTagWrapper {
+  align-self: flex-start;
+  margin-left: -4px;
+}
+
+.designTag {
+  display: block;
+  width: 140px;
+  height: auto;
+  transition: var(--transition-spring);
+}
+
+.designTag:hover {
+  transform: rotate(-2deg) scale(1.04);
+}
+
+/* Title Styling */
+.aboutTitle {
+  margin: 0;
+  font-size: 46px;
+  line-height: 1.15;
+  font-weight: 800;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: var(--text-primary);
+  letter-spacing: -1.5px;
+}
+
+.impactWord {
+  font-family: "Lucida Handwriting", "Kavivanar", "Kalam", cursive;
+  color: #f59e0b; /* Golden amber style */
+  font-style: italic;
+  font-weight: 500;
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.scribbleUnderline {
+  position: absolute;
+  bottom: -15px;
+  left: 0;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Description paragraph */
+.aboutDesc {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  font-family: "Poppins", sans-serif;
+  max-width: 620px;
+}
+
+/* Feature Pillars Wrapper */
+.pillarsWrapper {
+  width: 100%;
+  max-width: 580px;
+  margin-top: 8px;
+  transition: var(--transition-smooth);
+}
+
+.pillarsImage {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Collage Column */
+.rightColumn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.collageContainer {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  height: 430px;
+}
+
+/* Polaroid image tilted left */
+.polaroidWrapper {
+  position: absolute;
+  left: 0;
+  top: 50px;
+  width: 66%;
+  transform: rotate(-3deg);
+  z-index: 2;
+  transition: var(--transition-spring);
+  filter: drop-shadow(0 10px 20px rgba(22, 33, 77, 0.08));
+}
+
+.polaroidWrapper:hover {
+  transform: rotate(-1deg) translateY(-8px) scale(1.02);
+  z-index: 4;
+  filter: drop-shadow(0 20px 35px rgba(22, 33, 77, 0.16));
+}
+
+.polaroidImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* Snapshot note tilted right overlapping polaroid */
+.snapshotWrapper {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 52%;
+  transform: rotate(3deg);
+  z-index: 3;
+  transition: var(--transition-spring);
+  filter: drop-shadow(0 10px 20px rgba(22, 33, 77, 0.08));
+}
+
+.snapshotWrapper:hover {
+  transform: rotate(1deg) translateY(-8px) scale(1.02);
+  z-index: 4;
+  filter: drop-shadow(0 20px 35px rgba(22, 33, 77, 0.16));
+}
+
+.snapshotImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* Background Airplane Trail */
+.airplaneTrailWrapper {
+  width: 100%;
+}
+
+/* Responsive Media Queries */
+@media screen and (max-width: 992px) {
+  .aboutGrid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .aboutTitle {
+    font-size: 40px;
+  }
+
+  .aboutDesc {
+    font-size: 16px;
+    max-width: 100%;
+  }
+
+  .collageContainer {
+    max-width: 400px;
+    height: 390px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .aboutContainer {
+    padding: 32px 16px;
+    gap: 16px;
+  }
+
+  .aboutTitle {
+    font-size: 32px;
+  }
+
+  .designTag {
+    width: 120px;
+  }
+
+  .scribbleUnderline {
+    bottom: -12px;
+  }
+
+  .collageContainer {
+    max-width: 340px;
+    height: 330px;
+  }
+}

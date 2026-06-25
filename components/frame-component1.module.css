@@ -1,0 +1,200 @@
+.heroSectionContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Hero Section Grid (Two-Column Layout) */
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.heroInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.headingGroup {
+  position: relative;
+  display: inline-block;
+  align-self: flex-start;
+}
+
+.heroTitle {
+  margin: 0;
+  font-size: 46px;
+  line-height: 1.15;
+  font-weight: 800;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: var(--text-primary);
+  letter-spacing: -1.5px;
+}
+
+.designerWord {
+  font-family: "Lucida Handwriting", "Kavivanar", "Kalam", cursive;
+  color: #f59e0b; /* Golden amber style */
+  font-style: italic;
+  font-weight: 500;
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.scribbleUnderline {
+  position: absolute;
+  bottom: -15px;
+  left: 0;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.heroSubtitle {
+  margin: 8px 0 0 0;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-family: "Poppins", sans-serif;
+  max-width: 650px;
+}
+
+/* Sticky Notes Container and Interactive Overlays */
+.stickyNotesContainer {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  margin: 16px 0 0 0;
+  border-radius: 16px;
+  transition: var(--transition-spring);
+}
+
+.stickyNotesImage {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.stickyNoteLink {
+  position: absolute;
+  cursor: pointer;
+  border-radius: 12px;
+  background-color: transparent;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+              background-color 0.3s ease, 
+              box-shadow 0.4s ease;
+}
+
+.stickyNoteLink:hover {
+  background-color: rgba(22, 33, 77, 0.02);
+  transform: translateY(-6px) scale(1.02) rotate(1deg);
+  box-shadow: 0 12px 24px rgba(22, 33, 77, 0.06);
+}
+
+.stickyNoteLink:nth-of-type(2):hover {
+  transform: translateY(-6px) scale(1.02) rotate(-1deg);
+}
+
+/* Bottom section layout containing character and airplane trail background */
+.bottomSection {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+}
+
+.followFlowLink {
+  display: inline-block;
+  cursor: pointer;
+  transition: var(--transition-spring);
+  z-index: 5;
+}
+
+.followFlowLink:hover {
+  transform: translateY(-8px) scale(1.05);
+  filter: drop-shadow(0 15px 20px rgba(22, 33, 77, 0.15));
+}
+
+.followFlowImage {
+  display: block;
+  height: auto;
+}
+
+/* Paper Airplane Trail */
+.airplaneTrailWrapper {
+  align-self: stretch;
+  width: 100%;
+}
+
+/* Blackboard styles (relative to layout) */
+.blackboardContainer {
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: none;
+  transition: var(--transition-spring);
+  border: none;
+}
+
+.blackboardContainer:hover {
+  transform: translateY(-8px) scale(1.015) rotate(0.5deg);
+  box-shadow: none; /* No shadow as requested */
+}
+
+.blackboardImage {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media screen and (max-width: 992px) {
+  .heroGrid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .heroTitle {
+    font-size: 44px;
+  }
+  
+  .heroSubtitle {
+    font-size: 19px;
+  }
+
+  .blackboardContainer {
+    max-width: 620px;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .heroSectionContainer {
+    padding: 40px 16px;
+    gap: 40px;
+  }
+  
+  .heroTitle {
+    font-size: 34px;
+  }
+  
+  .scribbleUnderline {
+    bottom: -12px;
+  }
+  
+  .heroSubtitle {
+    font-size: 17px;
+  }
+}

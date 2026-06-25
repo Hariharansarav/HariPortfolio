@@ -1,0 +1,155 @@
+.internshipsHeader {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 40px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.introContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 680px;
+  flex: 1;
+}
+
+.badge {
+  background-color: #feba33; /* Solid warm yellow/orange */
+  color: #16214d; /* Dark navy text */
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 12px;
+  font-weight: 800;
+  font-family: "Sora", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
+  align-self: flex-start;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.highlight {
+  color: #835500; /* Amber/gold */
+}
+
+.sectionDescription {
+  margin: 10px 0 0 0;
+  font-size: 17.5px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-family: "Poppins", sans-serif;
+}
+
+.statusBoard {
+  background-color: var(--bg-card); /* Yellow #fff7cc */
+  border-radius: 12px;
+  padding: 32px 28px;
+  box-shadow: var(--shadow-sticky);
+  border: 1px solid rgba(22, 33, 77, 0.05);
+  position: relative;
+  width: 320px;
+  box-sizing: border-box;
+  transform: rotate(-1.5deg);
+}
+
+.tapeAccent {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%) rotate(2deg);
+  width: 100px;
+  height: 26px;
+  background-color: rgba(242, 230, 179, 0.7);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+  border-left: 2px dashed rgba(22,33,77,0.08);
+  border-right: 2px dashed rgba(22,33,77,0.08);
+  z-index: 10;
+}
+
+.boardTitle {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: "Bricolage Grotesque", sans-serif;
+  letter-spacing: 1px;
+  color: var(--text-primary);
+  border-bottom: 2px dashed rgba(22, 33, 77, 0.1);
+  padding-bottom: 12px;
+}
+
+.statusGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.statusRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.checkmark {
+  color: #10b981;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.workingMarker {
+  color: var(--accent-gold);
+  font-size: 14px;
+  animation: pulse 1.8s infinite ease-in-out;
+}
+
+.statusText {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.3; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.1); }
+  100% { opacity: 0.3; transform: scale(0.9); }
+}
+
+@media screen and (max-width: 992px) {
+  .sectionTitle {
+    font-size: 40px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .internshipsHeader {
+    padding: 40px 16px 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+  
+  .sectionTitle {
+    font-size: 32px;
+  }
+  
+  .statusBoard {
+    align-self: flex-start;
+    transform: rotate(0deg);
+    width: 100%;
+  }
+}

@@ -1,0 +1,425 @@
+.contactSection {
+  width: 100%;
+  background-color: #fdf0d5;
+  padding-bottom: 8px;
+}
+
+.contactWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 24px 48px;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.sectionHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.mainTitle {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 800;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: var(--text-primary);
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+}
+
+.helloHighlight {
+  display: inline-block;
+  background-color: #ffb347;
+  padding: 2px 14px;
+  border-radius: 4px;
+}
+
+.sectionDesc {
+  margin: 0;
+  font-size: 17px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  font-family: "Poppins", sans-serif;
+}
+
+.contactLayout {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 56px;
+  align-items: flex-start;
+}
+
+.socialStickyNotes {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  align-items: flex-start;
+}
+
+.stickyNote {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 26px 22px;
+  text-decoration: none;
+  color: var(--text-primary);
+  border-radius: 4px;
+  box-shadow: var(--shadow-sticky);
+  border: 1px solid rgba(22, 33, 77, 0.05);
+  position: relative;
+  transition: var(--transition-spring);
+  width: 100%;
+  max-width: 248px;
+  box-sizing: border-box;
+}
+
+.emailSticky {
+  background-color: #fff7cc;
+  transform: rotate(-1.8deg);
+}
+
+.linkedinSticky {
+  background-color: #d9ecf7;
+  transform: rotate(1.4deg);
+}
+
+.githubSticky {
+  background-color: #d4edda;
+  transform: rotate(-0.8deg);
+}
+
+.pinAccent {
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 13px;
+  height: 13px;
+  background: radial-gradient(circle at 35% 35%, #6eb3e8, #2b7fc7);
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.18);
+  z-index: 10;
+}
+
+.tapeAccent {
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  transform: translateX(-50%) rotate(2deg);
+  width: 72px;
+  height: 20px;
+  background-color: rgba(242, 230, 179, 0.75);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  border-left: 1.5px dashed rgba(22, 33, 77, 0.1);
+  border-right: 1.5px dashed rgba(22, 33, 77, 0.1);
+  z-index: 10;
+}
+
+.stickyHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 800;
+  font-family: "Sora", sans-serif;
+  color: #835500;
+  letter-spacing: 0.8px;
+}
+
+.linkedinSticky .stickyHeader,
+.githubSticky .stickyHeader {
+  color: #6b7280;
+}
+
+.stickyDetail {
+  font-size: 15px;
+  font-weight: 700;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  word-break: break-all;
+  color: var(--text-primary);
+}
+
+.linkedinDetail {
+  color: #0a66c2;
+  font-size: 17px;
+}
+
+.githubDetail {
+  color: #16214d;
+  font-size: 17px;
+}
+
+.polaroidDeco {
+  background-color: #ffffff;
+  padding: 12px 12px 18px;
+  box-shadow: var(--shadow-polaroid);
+  border-radius: 2px;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  transform: rotate(-2.5deg);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 168px;
+  align-self: flex-start;
+  margin-top: 8px;
+  margin-left: 12px;
+}
+
+.decoImage {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  object-fit: cover;
+}
+
+.decoLabel {
+  font-family: "Kalam", cursive;
+  font-size: 13px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.formSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.notebookPage {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 36px 40px 40px;
+  box-shadow: 0 4px 20px rgba(22, 33, 77, 0.08);
+  border: 1px solid rgba(22, 33, 77, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.notebookHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 1.5px dashed rgba(22, 33, 77, 0.12);
+  padding-bottom: 18px;
+}
+
+.headerTitleGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.logLabel {
+  font-size: 11px;
+  font-weight: 600;
+  font-family: "Sora", sans-serif;
+  color: #9ca3af;
+  letter-spacing: 1.2px;
+}
+
+.formTitle {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: var(--text-primary);
+  letter-spacing: -0.5px;
+}
+
+.notebookBody {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.formField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formField label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #835500;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.formField input {
+  border: none;
+  border-bottom: 1px solid rgba(22, 33, 77, 0.2);
+  background: transparent;
+  padding: 8px 2px;
+  font-size: 15px;
+  color: var(--text-primary);
+  font-family: "Poppins", sans-serif;
+  outline: none;
+  transition: var(--transition-smooth);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.formField input::placeholder,
+.formField textarea::placeholder {
+  color: #b0b4be;
+}
+
+.formField input:focus {
+  border-bottom-color: var(--text-primary);
+}
+
+.formField textarea {
+  border: none;
+  background-color: transparent;
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 27px,
+    rgba(22, 33, 77, 0.1) 27px,
+    rgba(22, 33, 77, 0.1) 28px
+  );
+  background-size: 100% 28px;
+  padding: 4px 2px;
+  font-size: 15px;
+  color: var(--text-primary);
+  font-family: "Poppins", sans-serif;
+  outline: none;
+  resize: vertical;
+  line-height: 28px;
+  min-height: 140px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.submitRow {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.submitButton {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: var(--text-primary);
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 14px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: var(--transition-smooth);
+  box-shadow: 0 4px 8px rgba(22, 33, 77, 0.15);
+}
+
+.submitButton:hover {
+  background-color: #0d1a3d;
+  transform: translateY(-1px);
+}
+
+.successMessage {
+  text-align: center;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.successMessage h4 {
+  margin: 0;
+  font-size: 22px;
+  color: #10b981;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.successMessage p {
+  margin: 0;
+  font-size: 15.5px;
+  color: var(--text-secondary);
+  font-family: "Poppins", sans-serif;
+}
+
+.responseBanner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: #6b7280;
+  font-family: "Poppins", sans-serif;
+  padding-left: 4px;
+}
+
+.responseBanner i {
+  font-style: italic;
+}
+
+.airplaneTrailWrapper {
+  width: 100%;
+}
+
+@media screen and (max-width: 992px) {
+  .contactLayout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .socialStickyNotes {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .stickyNote {
+    flex: 1;
+    min-width: 220px;
+    max-width: none;
+    transform: rotate(0deg) !important;
+  }
+
+  .polaroidDeco {
+    display: none;
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .contactWrapper {
+    padding: 48px 16px 32px;
+    gap: 32px;
+  }
+
+  .mainTitle {
+    font-size: 34px;
+  }
+
+  .helloHighlight {
+    padding: 2px 10px;
+  }
+
+  .notebookPage {
+    padding: 28px 20px 32px;
+  }
+}
